@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Zouhair Serrar – Portfolio Data Science, IA et Data Engineering</title>
-<meta name="description" content="Étudiant ingénieur ENSA Berrechid à la recherche d'un stage PFE de 6 mois en Data Science, IA et Data Engineering.">
+<meta name="description" content="Étudiant ingénieur ENSA Berrechid, disponible dès janvier 2027 pour un PFE de 4 à 6 mois. Data Engineering, IA, Data Science, BI, Cloud et MLOps.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Zouhair Serrar – Data Science, IA et Data Engineering">
-<meta property="og:description" content="Étudiant ingénieur à la recherche d'un PFE de 6 mois. Scoring crédit, NLP en streaming, pipelines de données et IA.">
+<meta property="og:description" content="PFE 2027 : Microsoft Fabric, LightShift-PatchCore, MLOps, scoring crédit, NLP et IA générative.">
 <meta name="theme-color" content="#070C18">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -220,6 +220,7 @@ footer{padding:28px 0 44px;color:var(--mu);font-size:.9rem}footer .w{display:fle
   .hero .hg { gap: 32px; }
   .hero-visual { justify-self: center; }
 }
+.featured .tp span:first-child{color:var(--ac);font-weight:600}.featured .rs{line-height:1.45}.featured .extension{margin-top:14px}.pj:target{outline:2px solid var(--ac);outline-offset:4px}.featured{border-top:3px solid var(--ac)}.pj .tp{gap:12px;align-items:flex-start}.pj .tp span:last-child{text-align:right}.tags li{overflow-wrap:anywhere}.fb:focus-visible,.tab:focus-visible{outline-offset:3px}
 </style>
 </head>
 <body>
@@ -233,10 +234,10 @@ footer{padding:28px 0 44px;color:var(--mu);font-size:.9rem}footer .w{display:fle
 <main id="top">
 <section class="hero"><canvas class="data-globe" aria-hidden="true"></canvas><div class="w hg">
 <div>
-<p class="av">Disponible pour un PFE de 6 mois dès janvier 2027</p>
+<p class="av">Disponible pour un PFE de 4 à 6 mois dès janvier 2027</p>
 <h1>Zouhair <b>Serrar</b></h1>
-<p class="role">Data Engineering · Machine Learning · BI</p>
-<p class="lead">Élève ingénieur en Systèmes d’information et Big Data à l’ENSA Berrechid. Je développe des pipelines de données, des modèles de scoring et des tableaux de bord Power BI.</p>
+<p class="role">Data Engineering · IA &amp; Machine Learning · BI · Cloud</p>
+<p class="lead">Élève ingénieur en Systèmes d’information et Big Data à l’ENSA Berrechid. Je conçois des pipelines Lakehouse et streaming, des solutions d’IA et de vision par ordinateur, des modèles de scoring et des tableaux de bord Power BI. Je m’intéresse à l’industrialisation des modèles et au RAG.</p>
 <div class="cta"><a class="bt p lg" href="#projets">Explorer mes projets</a><a class="bt lg" href="#cv">Choisir un CV</a></div>
 <div class="soc"><a href="https://github.com/ZOUHAIR-SERRAR" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/zouhair-serrar" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:serrar.ensa@uhp.ac.ma">E-mail</a></div>
 </div>
@@ -246,17 +247,23 @@ footer{padding:28px 0 44px;color:var(--mu);font-size:.9rem}footer .w{display:fle
 
 <section style="padding:8px 0 24px"><div class="w rv"><div class="kp">
 <div><a href="#scoreardi"><b>0,979</b><span>AUC du scoring crédit (XGBoost)</span></a></div>
-<div><b>4 h → &lt; 2 min</b><span>latence du pipeline de sentiment</span></div>
+<div><a href="#lightshift"><b>−84,96 %</b><span>faux positifs relatifs · test rétrospectif PatchCore</span></a></div>
 <div><b>500 000+</b><span>tweets traités en streaming</span></div>
-<div><b>200 000+</b><span>relevés IoT en architecture Lambda</span></div>
+<div><a href="#fabric"><b>32 718</b><span>lignes sources · Lakehouse Fabric</span></a></div>
 </div></div></section>
 
 <section id="projets"><div class="w rv">
 <h2>Projets, avec leurs résultats</h2>
-<p class="sub">Chaque projet est présenté avec le résultat mesuré. Filtrez par domaine.</p>
-<div class="fl"><button class="fb" data-f="all" aria-pressed="true">Tous</button><button class="fb" data-f="de" aria-pressed="false">Data Engineering</button><button class="fb" data-f="ia" aria-pressed="false">IA et ML</button><button class="fb" data-f="ds" aria-pressed="false">Data Science</button></div>
+<p class="sub">Projets académiques et professionnels : architecture, technologies et résultats mesurés lorsque disponibles. Filtrez par domaine.</p>
+<div class="fl"><button class="fb" data-f="all" aria-pressed="true">Tous</button><button class="fb" data-f="de" aria-pressed="false">Data Engineering</button><button class="fb" data-f="ia" aria-pressed="false">IA et ML</button><button class="fb" data-f="ds" aria-pressed="false">Data Science</button><button class="fb" data-f="bi" aria-pressed="false">BI &amp; Analytics</button><button class="fb" data-f="cloud" aria-pressed="false">Cloud &amp; MLOps</button></div>
 <div class="pg">
-<article class="pj" data-c="ds ia">
+<article class="pj featured" id="fabric" data-c="de bi cloud"><div class="tp"><span>Data Engineering · Lakehouse</span><span>2026 · En binôme</span></div><h3>Microsoft Fabric — Lakehouse</h3><p>Architecture médaillon <b>Bronze / Silver / Gold</b> dans OneLake : ingestion, nettoyage et transformation distribuée avec <b>PySpark</b>, tables <b>Delta Lake</b>, modélisation en étoile et chargements MERGE.</p><div class="rs"><b>32 718</b> lignes sources traitées</div><ul class="tags"><li>Microsoft Fabric</li><li>OneLake</li><li>Lakehouse</li><li>Delta Lake</li><li>PySpark</li><li>SQL</li></ul></article>
+<article class="pj featured" id="lightshift" data-c="ia ds"><div class="tp"><span>Computer Vision · Recherche</span><span>2026 · En binôme</span></div><h3>LightShift-PatchCore — Compact-152</h3><p>Détection et localisation d’anomalies industrielles robustes aux variations d’éclairage : adaptateur résiduel, agrégation spatiale, métrique discriminante et banques mémoire hiérarchiques FP16 sur <b>ResNet-18</b> gelé.</p><div class="rs"><b>35,98 % → 5,41 %</b> FPR macro · réduction relative de 84,96 %</div><ul class="tags"><li>PyTorch</li><li>PatchCore</li><li>Anomalib</li><li>ResNet-18</li><li>FP16</li><li>MVTec AD</li></ul><details class="extension"><summary>Protocole et compromis</summary><p>Test rétrospectif : 261 images originales, 3 catégories (Bottle, Carpet, Cable), 3 graines et 3 conditions d’éclairage. F1 : 89,47 % → 91,65 %. Pixel AUROC : 96,07 % → 97,01 %. Stockage banques et métrique : 456 → 321,11 Kio. Latence CPU : 17,42 → 20,73 ms ; rappel en baisse de 3,87 points. Aucune validation physique indépendante à ce stade.</p></details></article>
+<article class="pj featured" id="mlops" data-c="cloud ia ds"><div class="tp"><span>MLOps · Monitoring</span><span>2026</span></div><h3>Monitoring et automatisation ML</h3><p>Pipeline de suivi des performances, contrôle de dérive, versionnement des modèles, alertes et réentraînement automatisé. Suivi des expérimentations avec <b>MLflow</b>.</p><ul class="tags"><li>MLflow</li><li>Python</li><li>scikit-learn</li><li>SQLite</li><li>Model monitoring</li><li>Data drift</li></ul></article>
+<article class="pj featured" id="openstack" data-c="cloud de"><div class="tp"><span>Cloud · Infrastructure</span><span>2026 · TP</span></div><h3>Cloud privé OpenStack</h3><p>Configuration d’un environnement <b>DevStack</b> sur Ubuntu/VMware : réseaux, routeur, images, instances virtuelles et règles de sécurité. Vérification de la connectivité.</p><ul class="tags"><li>OpenStack</li><li>DevStack</li><li>VMware</li><li>Ubuntu</li><li>Nova</li><li>Neutron</li><li>Glance</li></ul></article>
+<article class="pj featured" id="sparkml" data-c="de ds ia"><div class="tp"><span>Big Data · Machine Learning</span><span>2026 · TP</span></div><h3>Prédiction du churn — Spark MLlib</h3><p>Pipeline de classification avec <b>PySpark ML</b>, Random Forest, Decision Tree, validation croisée et sauvegarde du modèle.</p><ul class="tags"><li>Apache Spark</li><li>PySpark ML</li><li>Random Forest</li><li>Decision Tree</li><li>CrossValidator</li></ul></article>
+<article class="pj featured" id="helmet" data-c="ia"><div class="tp"><span>Computer Vision</span><span>2026 · Projet académique</span></div><h3>Détection de casques — YOLOv11</h3><p>Entraînement et évaluation d’un modèle de détection d’objets pour identifier les casques de sécurité sur des images.</p><ul class="tags"><li>YOLOv11</li><li>Roboflow</li><li>Python</li><li>Google Colab</li></ul></article>
+<article class="pj" data-c="ds ia bi">
 <div class="tp"><span>Data Science · Risque crédit</span><span>2026 · Stage PFA</span></div>
 <h3>ScoreARDI</h3>
 <p>Comparaison de la régression logistique et de XGBoost sur 5 282 dossiers, avec séparation entraînement/test groupée par client.</p>
@@ -285,9 +292,8 @@ footer{padding:28px 0 44px;color:var(--mu);font-size:.9rem}footer .w{display:fle
 <div class="rs"><b>89 %</b>de précision sur les anomalies</div>
 <ul class="tags"><li>XGBoost</li><li>LSTM</li></ul></article>
 <article class="pj" data-c="ia"><div class="tp"><span>IA et LLM</span><span>2026</span></div><h3>Synth-Companion</h3>
-<p>Agent IA combinant apprentissage par renforcement, <b>LLM</b>, <b>FastAPI</b> et voix (<b>TTS/STT</b>), intégré à une escape room hybride VR/Desktop.</p>
-<div class="rs"><b>&lt; 200 ms</b>de latence</div>
-<ul class="tags"><li>Reinforcement Learning</li><li>LLM</li><li>FastAPI</li><li>TTS/STT</li><li>VR</li></ul></article>
+<p>Agent conversationnel <b>LLM</b> intégré à une escape room hybride VR/Desktop multijoueur. Backend <b>FastAPI</b>, API Groq, reconnaissance et synthèse vocales avec Whisper et edge-tts ; synchronisation avec Unity Netcode.</p>
+<ul class="tags"><li>LLM</li><li>Groq</li><li>FastAPI</li><li>Whisper</li><li>edge-tts</li><li>Unity</li><li>Netcode</li></ul></article>
 </div>
 </div></section>
 
@@ -301,17 +307,18 @@ footer{padding:28px 0 44px;color:var(--mu);font-size:.9rem}footer .w{display:fle
 <button class="tab" role="tab">Restituer et déployer</button>
 </div>
 <div class="pn"><p>Ingestion de flux et de fichiers, stockage relationnel et NoSQL.</p>
-<ul class="tags"><li>Kafka</li><li>NiFi</li><li>Hadoop</li><li>PostgreSQL</li><li>MySQL</li><li>SQLite</li><li>MongoDB</li></ul>
+<ul class="tags"><li>Kafka</li><li>NiFi</li><li>Hadoop</li><li>OneLake</li><li>Delta Lake</li><li>PostgreSQL</li><li>MySQL</li><li>SQLite</li><li>MongoDB</li></ul>
 <p class="use"><b>Utilisé dans :</b> analyse de sentiment en streaming, maintenance prédictive.</p></div>
 <div class="pn"><p>Transformations SQL, traitements distribués et orchestration quotidienne.</p>
-<ul class="tags"><li>Python</li><li>SQL</li><li>Spark / PySpark</li><li>Snowflake</li><li>dbt</li><li>Airflow</li></ul>
-<p class="use"><b>Utilisé dans :</b> pipeline ELT de ventes, entrepôt en étoile de ScoreARDI.</p></div>
+<ul class="tags"><li>Python</li><li>SQL</li><li>Microsoft Fabric</li><li>Lakehouse</li><li>Spark / PySpark</li><li>Snowflake</li><li>dbt</li><li>Airflow</li></ul>
+<p class="use"><b>Utilisé dans :</b> Lakehouse Microsoft Fabric, pipeline ELT de ventes, entrepôt en étoile de ScoreARDI.</p></div>
 <div class="pn"><p>Scoring, NLP, séries temporelles et agents IA, avec explication des prédictions.</p>
-<ul class="tags"><li>scikit-learn</li><li>XGBoost</li><li>PyTorch</li><li>TensorFlow</li><li>SHAP</li><li>BERT / CamemBERT</li><li>LLM</li></ul>
-<p class="use"><b>Utilisé dans :</b> ScoreARDI, prédiction climatique, Synth-Companion, analyse de sentiment.</p></div>
+<ul class="tags"><li>scikit-learn</li><li>XGBoost</li><li>PyTorch</li><li>TensorFlow</li><li>SHAP</li><li>BERT / CamemBERT</li><li>LLM</li><li>PatchCore</li><li>ResNet-18</li><li>YOLOv11</li><li>Spark MLlib</li></ul>
+<p class="use"><b>En cours d’approfondissement :</b> RAG (Retrieval-Augmented Generation), recherche sémantique et embeddings.</p>
+<p class="use"><b>Utilisé dans :</b> ScoreARDI, LightShift-PatchCore, Synth-Companion, prédiction du churn, analyse de sentiment.</p></div>
 <div class="pn"><p>Tableaux de bord, API et conteneurs pour rendre les résultats utilisables.</p>
-<ul class="tags"><li>Power BI</li><li>DAX</li><li>Power Query</li><li>Elasticsearch</li><li>Kibana</li><li>FastAPI</li><li>Docker</li><li>Git / GitHub</li><li>Linux</li></ul>
-<p class="use"><b>Utilisé dans :</b> ScoreARDI (API et tableaux de bord), stage MZ Sakane, analyse de sentiment.</p></div>
+<ul class="tags"><li>Power BI</li><li>DAX</li><li>Power Query</li><li>Elasticsearch</li><li>Kibana</li><li>FastAPI</li><li>Docker</li><li>Git / GitHub</li><li>Linux</li><li>MLflow</li><li>OpenStack</li><li>VMware</li><li>Azure (notions)</li><li>AWS (notions)</li></ul>
+<p class="use"><b>Utilisé dans :</b> ScoreARDI (API et tableaux de bord), monitoring MLOps, cloud privé OpenStack, stage MZ Sakane.</p></div>
 </div></section>
 
 <section id="experiences"><div class="w rv">
@@ -380,7 +387,7 @@ footer{padding:28px 0 44px;color:var(--mu);font-size:.9rem}footer .w{display:fle
 <section id="contact"><div class="w rv"><div class="ct">
 <p class="av">Disponible à partir de janvier 2027</p>
 <h2>Un PFE en Data ou en IA à proposer ?</h2>
-<p>Je cherche un stage de fin d’études de 6 mois. Écrivez-moi pour échanger sur votre sujet.</p>
+<p>Je cherche un stage de fin d’études de 4 à 6 mois. Écrivez-moi pour échanger sur votre sujet.</p>
 <div class="em"><a class="m" href="mailto:serrar.ensa@uhp.ac.ma">serrar.ensa@uhp.ac.ma</a><button class="bt" id="cp" type="button">Copier</button></div>
 <div class="cta"><a class="bt lg" href="https://linkedin.com/in/zouhair-serrar" target="_blank" rel="noopener">LinkedIn</a><a class="bt lg" href="https://github.com/ZOUHAIR-SERRAR" target="_blank" rel="noopener">GitHub</a><a class="bt lg" href="#cv">Choisir un CV</a></div>
 </div></div></section>
